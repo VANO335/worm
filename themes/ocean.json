@@ -1,0 +1,14 @@
+{
+    "name": "ocean",
+    "background": "#0D2137",
+    "snake_head": "#00CED1",
+    "snake_body": "#20B2AA",
+    "food": "#FF4500",
+    "food_bonus": "#FFD700",
+    "food_poison": "#4B0082",
+    "text": "#87CEEB",
+    "text_shadow": "#000000",
+    "button": "#1A3A5C",
+    "button_hover": "#2A4A6C",
+    "border": "#00CED1"
+}

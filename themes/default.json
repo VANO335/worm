@@ -1,0 +1,14 @@
+{
+    "name": "default",
+    "background": "#14141E",
+    "snake_head": "#00FF00",
+    "snake_body": "#00C800",
+    "food": "#FF0000",
+    "food_bonus": "#FFFF00",
+    "food_poison": "#800080",
+    "text": "#FFFFFF",
+    "text_shadow": "#000000",
+    "button": "#46465A",
+    "button_hover": "#646478",
+    "border": "#323246"
+}

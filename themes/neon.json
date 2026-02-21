@@ -1,0 +1,14 @@
+{
+    "name": "neon",
+    "background": "#0A0A15",
+    "snake_head": "#00FFFF",
+    "snake_body": "#00CCCC",
+    "food": "#FF00FF",
+    "food_bonus": "#00FF00",
+    "food_poison": "#FF0000",
+    "text": "#00FFFF",
+    "text_shadow": "#000033",
+    "button": "#1A1A2E",
+    "button_hover": "#2A2A4E",
+    "border": "#00FFFF"
+}
